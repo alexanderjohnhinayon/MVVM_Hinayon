@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MVVM</string>
+    <string name="product_image">Product Image</string>
+    <string name="jbl_products_title">JBL Products</string>
+</resources>
